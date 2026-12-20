@@ -1,0 +1,17 @@
+{
+  "name": "recodeals-price-oracle",
+  "version": "7.0.0",
+  "description": "Zero-auth EUR market price percentiles (P25/P50/P75), 2027 car import duties, district realty corridors, and EU Omnibus 30-day store discount audits across 17 European & MENA markets.",
+  "author": {
+    "name": "RecoDeals",
+    "url": "https://recodeals.app/en/developers"
+  },
+  "homepage": "https://recodeals.app/en/developers",
+  "license": "MIT",
+  "mcpServers": {
+    "recodeals-oracle": {
+      "type": "http",
+      "url": "https://recodeals.app/mcp/public"
+    }
+  }
+}

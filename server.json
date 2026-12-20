@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.recodeals/price-oracle",
+  "title": "RecoDeals EUR Price, Tax & APR Oracle (17 Markets)",
+  "description": "EUR price valuations, 2027 car import taxes, rental yields & Omnibus discounts across 17 markets.",
+  "version": "7.0.0",
+  "websiteUrl": "https://recodeals.app/en/developers",
+  "repository": {
+    "url": "https://github.com/RecoDeals/recodeals-mcp-oracle",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://recodeals.app/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://recodeals.app/mcp/public"
+    }
+  ]
+}
