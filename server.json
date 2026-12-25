@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.recodeals/price-oracle",
-  "title": "RecoDeals EUR Price, Tax & APR Oracle (17 Markets)",
-  "description": "EUR price valuations, 2027 car import taxes, rental yields & Omnibus discounts across 17 markets.",
-  "version": "7.6.0",
+  "title": "RecoDeals EUR Price, Tax & Discount Oracle (17 Markets)",
+  "description": "EUR price ranges, 2027 car import taxes, rental yields & 30-day discount checks in 17 countries.",
+  "version": "7.6.1",
   "websiteUrl": "https://recodeals.app/en/developers",
   "repository": {
     "url": "https://github.com/RecoDeals/recodeals-mcp-oracle",

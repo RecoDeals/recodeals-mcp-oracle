@@ -1,0 +1,6 @@
+description = "Check the fair EUR market price range (P25/P50/P75) and store prices for a product or vehicle in one of 17 countries."
+prompt = """
+Use the `recodeals-oracle` MCP tools (`check_fair_price` or `search_catalog_and_batch_check`) to check: {{args}}
+
+If the country (MD, RO, BG, IE, AE, DE, AT, NL, PL, LT, IT, EE, LV, PT, AM, SK, CZ) or a vehicle's manufacturing year is missing, ask the user before judging an asking price. Report used classifieds, new sealed classifieds, and retail store prices separately in EUR, state `price_basis` honestly (`EMPIRICAL` observed market vs `FAMILY_POOL`/`REFERENCE` estimate), and link to `attribution.source_url`.
+"""

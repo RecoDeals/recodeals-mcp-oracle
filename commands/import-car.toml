@@ -1,0 +1,6 @@
+description = "Estimate 2026 and 2027 car import duties, excise/VRT/NoVA/BPM/akcyza, and VAT across 17 countries."
+prompt = """
+Use the `recodeals-oracle` MCP tool `estimate_auto_import_total_2027` (and `inspect_vehicle_and_tire_compliance` if relevant) to calculate import taxes and total landed cost in EUR for: {{args}}
+
+If any required vehicle attribute (destination country, purchase price, manufacturing year, fuel type, engine displacement cc, power kW, or CO2 g/km where required by law) is missing, ask the user concisely. Present the itemized statutory breakdown and cite `attribution.source_url`.
+"""

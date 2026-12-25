@@ -1,0 +1,18 @@
+{
+  "name": "recodeals",
+  "displayName": "RecoDeals",
+  "version": "7.6.1",
+  "description": "Usual EUR prices of used and new electronics, cars and homes in 17 countries, with 30-day store discount checks, 2027 car import taxes and home buying costs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Is 700 EUR a fair price for a used iPhone 16 Pro 128GB in Germany?",
+    "What do apartments cost per m² in Botanica, Chișinău, and what rent do they bring?",
+    "What would it cost to import a 2021 VW Golf 1.5 TSI (1,498 cc, 110 kW, 130 g/km CO2) bought in Germany for 17,000 EUR into Ireland?"
+  ],
+  "author": {
+    "name": "Alexei Topol",
+    "url": "https://recodeals.app/en/about"
+  },
+  "homepage": "https://recodeals.app/en/developers",
+  "repository": "https://github.com/RecoDeals/recodeals-mcp-oracle"
+}

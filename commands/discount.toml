@@ -1,0 +1,6 @@
+description = "Verify whether an advertised store crossed-out 'was' price complies with the 30-day lowest-price rule."
+prompt = """
+Use the `recodeals-oracle` MCP tool `verify_omnibus_discount` to check the advertised discount for: {{args}}
+
+Compare the crossed-out price against the store's observed 30-day lowest price in EUR, cite the applicable national statute returned by the tool, and if the store lacks 30 consecutive days of observed history, state clearly that the discount cannot yet be verified rather than guessing.
+"""

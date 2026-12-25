@@ -1,7 +1,8 @@
 {
-  "name": "recodeals-price-oracle",
-  "version": "7.6.0",
-  "description": "Zero-auth EUR market price percentiles (P25/P50/P75), 2027 car import duties, district realty EUR/m2 corridors, and EU Omnibus 30-day discount verification across 17 markets.",
+  "name": "recodeals-mcp-oracle",
+  "version": "7.6.1",
+  "description": "Zero-auth EUR market price ranges (P25/P50/P75), 30-day store discount verification, 2027 car import duties, and district real estate prices across 17 countries.",
+  "contextFileName": "GEMINI.md",
   "mcpServers": {
     "recodeals-oracle": {
       "httpUrl": "https://recodeals.app/mcp/public"
